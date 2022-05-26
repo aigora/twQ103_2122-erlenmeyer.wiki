@@ -37,7 +37,7 @@ La función `(int main)` contiene una serie de características importantes:
 2. Un **fichero** en el que se almacenará el nombre del jugador, sus logros y su puntuación.
 3. Un **vector de estructuras** denominado jugador de dimensión 100
 
-##### Menú Principal
+##### MENÚ PRINCIPAL
 
 
 ![image](https://user-images.githubusercontent.com/80399652/170548083-ea964424-189c-47d1-b202-7f5eb04d30fe.png)
@@ -47,7 +47,7 @@ Si elegimos la primera opción *reglas*. Se mostrarán las normas que se han de 
 Si elegimos la opción *jugar* . Se irán mostrando los minijuegos de uno en uno, no pasando al siguiente hasta que el jugador lo haya completado o se haya rendido. El programa consta de cuatro minijuegos.
 
 
-#### Minijuego 1:
+### MINIJUEGO 1:
 
 El programa ofrece una serie de elementos y se debe encontrar aquél que se forme a partir de las letras de dichos componentes. Solución: **potasio**
 En caso de acertar el usuario recibirá 5 puntos . 
@@ -58,7 +58,7 @@ Mediante un bucle `while` se ha implementado la opción pista para ayudar al usu
 ![image](https://user-images.githubusercontent.com/80399652/170548918-0d894122-0fac-4fc8-85a8-7cb286f318ac.png)
 
 
-### Minijuego 2:
+### MINIJUEGO 2:
 
 El segundo minijuego consiste en un acertijo para el usuario. Dependiendo de la opción que haya elegido previamente se le mostrará el acertijo de manera invertida o no.
 
