@@ -66,6 +66,21 @@ Solución: **3**
 
 ![image](https://user-images.githubusercontent.com/80399652/170549316-8fd97609-9a07-4515-afb8-7432deb06228.png)
 
+
 Mediante el uso de un `for` invertimos la cadena
 ![image](https://user-images.githubusercontent.com/80399652/170549573-ac686c65-af2a-47ef-b954-cc636d7636ea.png)
+
+
+### MINIJUEGO 3:
+
+El tercer minijuego es una sopa de letras, donde el usuario debe encontrar las 5 palabras escondidas. Cada palabra encontrada equivale a 5 puntos.
+En caso de no encontrarlas tendrá la opción de pasar al siguiente minijuego. 
+Palabras a encontrar:
+
+1. **erlenmeyer**
+2. **dorado**
+3. **quiere**
+4. **destruir**
+5. **mundo**
+
 
