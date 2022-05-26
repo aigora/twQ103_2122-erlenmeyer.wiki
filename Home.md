@@ -10,7 +10,7 @@ En primer lugar hemos creado una estructura que tiene incorporados una serie de 
 
 - **La estructura usuario** : será usada para almacenar el nombre del jugador y la puntuación que consigue en cada minijuego.
 
-###FUNCIONES EMPLEADAS:
+### **FUNCIONES EMPLEADAS**:
 
 `minijuego1 (int puntuacion)`
 
