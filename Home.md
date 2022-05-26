@@ -12,4 +12,9 @@ En primer lugar hemos creado una estructura que tiene incorporados una serie de 
 
 ###FUNCIONES EMPLEADAS:
 
-[minijuego1 (int puntuacion)]
+`minijuego1 (int puntuacion)`
+`minijuego2 (int puntuacion)`
+`minijuego3 ()`
+`SopaLetras (int puntuacion)`
+
+
