@@ -26,6 +26,7 @@ En primer lugar hemos creado una estructura que tiene incorporados una serie de 
 
 
 Podemos ver lo anteriormente comentado en la siguiente imagen:
+
 ![image](https://user-images.githubusercontent.com/80399652/170546852-21f42ba8-065e-4ef9-bfe8-5c328d73e850.png)
 
 
@@ -41,6 +42,7 @@ La función `(int main)` contiene una serie de características importantes:
 
 
 ![image](https://user-images.githubusercontent.com/80399652/170548083-ea964424-189c-47d1-b202-7f5eb04d30fe.png)
+
 
 Si elegimos la primera opción *reglas*. Se mostrarán las normas que se han de seguir para realizar el programa.
 
@@ -58,6 +60,7 @@ Mediante un bucle `while` se ha implementado la opción pista para ayudar al usu
 ![image](https://user-images.githubusercontent.com/80399652/170548918-0d894122-0fac-4fc8-85a8-7cb286f318ac.png)
 
 
+
 ### MINIJUEGO 2:
 
 El segundo minijuego consiste en un acertijo para el usuario. Dependiendo de la opción que haya elegido previamente se le mostrará el acertijo de manera invertida o no.
@@ -68,6 +71,7 @@ Solución: **3**
 
 
 Mediante el uso de un `for` invertimos la cadena
+
 ![image](https://user-images.githubusercontent.com/80399652/170549573-ac686c65-af2a-47ef-b954-cc636d7636ea.png)
 
 
