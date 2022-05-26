@@ -1,9 +1,15 @@
 Welcome to the twQ103_2122-erlenmeyer wiki!
 
-## Breve descripción.
+## BREVE DESCRIPCIÓN.
 
 Nuestro proyecto consiste en una serie de minijuegos que nuestro protagonista 'Mike' deberá ir superando para alzarse con el erlenmeyer dorado y derrotar al Dr.Zalben. Cada minijuego consta de una cierta puntuación que se irá acumulando a medida que avance el programa.
 
 #### A continuación se explicará más detalladamente el programa.
 
+En primer lugar hemos creado una estructura que tiene incorporados una serie de parámetros que se usarán a lo largo del juego.
+
 - **La estructura usuario** : será usada para almacenar el nombre del jugador y la puntuación que consigue en cada minijuego.
+
+###FUNCIONES EMPLEADAS:
+
+[minijuego1 (int puntuacion)]
