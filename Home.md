@@ -6,11 +6,14 @@ Nuestro proyecto consiste en una serie de minijuegos que nuestro protagonista 'M
 
 #### A continuación se explicará más detalladamente el programa.
 
+
 En primer lugar hemos creado una estructura que tiene incorporados una serie de parámetros que se usarán a lo largo del juego.
 
 - **La estructura usuario** : será usada para almacenar el nombre del jugador y la puntuación que consigue en cada minijuego.
 
+
 ### **FUNCIONES EMPLEADAS**:
+
 
 `minijuego1 (int puntuacion)`
 
@@ -22,6 +25,7 @@ En primer lugar hemos creado una estructura que tiene incorporados una serie de 
 
 
 <Podemos ver lo anteriormente comentado en la siguiente imagen:>
+
 
 ![image](https://user-images.githubusercontent.com/80399652/170546852-21f42ba8-065e-4ef9-bfe8-5c328d73e850.png)
 
