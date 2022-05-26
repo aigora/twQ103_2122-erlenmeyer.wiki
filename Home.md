@@ -73,7 +73,7 @@ Mediante el uso de un `for` invertimos la cadena
 
 ### MINIJUEGO 3:
 
-El tercer minijuego es una sopa de letras, donde el usuario debe encontrar las 5 palabras escondidas. Cada palabra encontrada equivale a 5 puntos.
+El tercer minijuego es una sopa de letras, donde el usuario debe encontrar las 5 palabras escondidas. Cada palabra encontrada equivale a **5 puntos**.
 En caso de no encontrarlas tendrá la opción de pasar al siguiente minijuego. 
 Palabras a encontrar:
 
@@ -82,5 +82,13 @@ Palabras a encontrar:
 3. **quiere**
 4. **destruir**
 5. **mundo**
+
+![image](https://user-images.githubusercontent.com/80399652/170550399-cfdb6edf-588c-4ae5-bd0d-5eb0c97dbd44.png)
+
+Mediante el uso de la función `strcmp` se va comparando carácter a carácter la palabra tecleada con la solución.
+En caso de que ambas sean iguales, el usuario obtendrá una puntuación de **5 puntos**.
+Este método se ejecutará un total de cinco veces, una por cada palabra haciendo uso del `else if`.
+Por cada palabra no acertada se restará un punto.
+
 
 
