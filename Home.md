@@ -100,4 +100,19 @@ Este método se ejecutará un total de cinco veces, una por cada palabra haciend
 Por cada palabra no acertada se restará un punto.
 
 
+### MINIJUEGO 4
+
+Se mostrará un mensaje secreto en pantalla con varios caracteres sobrantes. El usuario deberá ir eliminándolos hasta conseguir descifrarlo.
+Haciendo uso de la función `strcmp`, comentada en el minijuego anterior, se irán comparando los caracteres hasta obtener el código final.
+
+
+![image](https://user-images.githubusercontent.com/80399652/170772021-cd056e0a-f1d8-4c60-8e79-a4c51e04743d.png)
+
+Ejemplo del uso de `strcmp`
+
+![image](https://user-images.githubusercontent.com/80399652/170772195-07831a91-bdaf-4b6a-bf3c-ac947a740644.png)
+
+
+
+
 
