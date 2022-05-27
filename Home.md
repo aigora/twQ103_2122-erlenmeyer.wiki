@@ -103,7 +103,7 @@ Por cada palabra no acertada se restará un punto.
 Tecleando (paso), re romperá dicho bucle y se mostrarán las soluciones. Solamente se almacenarán los puntos de las palabras que se hayan encontrado
 
 
-### MINIJUEGO 4
+### MINIJUEGO 4:
 
 Se mostrará una cadena de texto (mensaje secreto) con varios caracteres sobrantes.l En dicha cadena de caractereshay 5 letras que se repiten de manera notable, el usuario deberá averiguarlos y así descifrar el código.
 
@@ -115,7 +115,7 @@ Ejemplo del uso de `strcmp`
 ![image](https://user-images.githubusercontent.com/80399652/170772195-07831a91-bdaf-4b6a-bf3c-ac947a740644.png)
 
 
-### MINIJUEGO 5
+### MINIJUEGO 5:
 
 El último minijuego es un piedra papel o tijera contra el Dr.Zalben al mejor de 3. En este minijuego se ha hecho uso del comando `rand` para que la máquina elija aleatoriamente entre las tres opciones. 
 Mediante el uso de un `switch case` se barajan todas posibilidades de empate, derrota o victoria.
