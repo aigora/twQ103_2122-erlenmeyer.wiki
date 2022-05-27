@@ -38,7 +38,9 @@ Podemos ver lo anteriormente comentado en la siguiente imagen:
 La función `(int main)` contiene una serie de características importantes:
 
 1. **Menú principal**.  Al que se accederá de manera instantánea y se mostrarán una serie de opciones.
-2. Un **fichero** en el que se almacenará el nombre del jugador, sus logros y su puntuación.
+2. Dos **ficheros** 
+- **entrada.txt** en el que se almacenarán y modificarán los datos del usuario
+-**salida.txt** fichero de lectura para mostrar las reglas de los minijuegos
 3. Un **vector de estructuras** denominado jugador de dimensión 100
 
 ##### MENÚ PRINCIPAL
