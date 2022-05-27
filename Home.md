@@ -130,7 +130,8 @@ Uso del `switch case`
 
 
 En caso de haber perdido en el último minijuego, se hará un sumatorio total de la puntuación obtenida a lo largo de los juegos y se mostrará por pantalla.
-En caso contrario, se mostrará al ususario con un último acertijo, que en caso de adivinarlo se le abrirá  una caja fuerte con el merecido **erlenmeyer dorado** y habrá completado la yincana.
+En caso contrario, se mostrará al ususario con un último acertijo, que en caso de adivinarlo se le abrirá  una caja fuerte con el merecido **erlenmeyer dorado** y su puntuación total. 
+Habrá completado la yincana.
 
 En caso de no introducir el código final, se realizará un bucle hasta ser introducido.
 
