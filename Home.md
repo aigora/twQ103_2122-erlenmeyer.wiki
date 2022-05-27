@@ -2,7 +2,7 @@ Welcome to the twQ103_2122-erlenmeyer wiki!
 
 ## BREVE DESCRIPCIÓN.
 
-Nuestro proyecto consiste en una serie de minijuegos que nuestro protagonista 'Mike' deberá ir superando para alzarse con el erlenmeyer dorado y derrotar al Dr.Zalben. Cada minijuego consta de una cierta puntuación que se irá acumulando a medida que avance el programa.
+Nuestro proyecto consiste en un total de 5 minijuegos que nuestro protagonista 'Mike' deberá ir superando para alzarse con el erlenmeyer dorado y derrotar al Dr.Zalben. Cada minijuego consta de una cierta puntuación que se irá acumulando a medida que avance el programa.
 
 #### A continuación se explicará más detalladamente el programa.
 
@@ -15,19 +15,22 @@ En primer lugar hemos creado una estructura que tiene incorporados una serie de 
 ### **FUNCIONES EMPLEADAS**:
 
 
-`minijuego1 (int puntuacion)`
+`int minijuego1 (int puntuacion)`
 
-`minijuego2 (int puntuacion)`
+`int minijuego2 (int puntuacion)`
 
-`minijuego3 ()`
+`int SopaLetras (int puntuacion)`
 
-`SopaLetras (int puntuacion)`
+`int codigosecreto (int puntuacion)`
+
+`int minijuego3 (int puntuacion)`
 
 
 
 Podemos ver lo anteriormente comentado en la siguiente imagen:
 
-![image](https://user-images.githubusercontent.com/80399652/170546852-21f42ba8-065e-4ef9-bfe8-5c328d73e850.png)
+![image](https://user-images.githubusercontent.com/80399652/170768689-079b5e5d-27f9-4459-8e9b-f967876da218.png)
+
 
 
 ### FUNCIÓN PRINCIPAL
