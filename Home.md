@@ -121,6 +121,11 @@ Mediante el uso de un `switch case` se barajan todas posibilidades de empate, de
 
 ![image](https://user-images.githubusercontent.com/80399652/170774622-d5370be2-811e-474b-982c-ad2764b78b38.png)
 
+Uso del `switch case`
+
+![image](https://user-images.githubusercontent.com/80399652/170775405-8d4aae9a-407f-4d93-96b5-8c0ca06ee307.png)
+
+
 
 
 
