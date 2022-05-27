@@ -113,6 +113,14 @@ Ejemplo del uso de `strcmp`
 ![image](https://user-images.githubusercontent.com/80399652/170772195-07831a91-bdaf-4b6a-bf3c-ac947a740644.png)
 
 
+### MINIJUEGO 5
+
+El último minijuego es un piedra papel o tijera contra el Dr.Zalben al mejor de 3. En este minijuego se ha hecho uso del comando `rand` para que la máquina elija aleatoriamente entre las tres opciones. 
+Mediante el uso de un `switch case` se barajan todas posibilidades de empate, derrota o victoria.
+
+
+![image](https://user-images.githubusercontent.com/80399652/170774622-d5370be2-811e-474b-982c-ad2764b78b38.png)
+
 
 
 
