@@ -67,8 +67,10 @@ Mediante un bucle `while` se ha implementado la opción pista para ayudar al usu
 
 
 ### MINIJUEGO 2:
+El segundo minijuego comienza con una pregunta.
 
-El segundo minijuego consiste en un acertijo para el usuario. Dependiendo de la opción que haya elegido previamente se le mostrará el acertijo de manera invertida o no.
+
+El segundo minijuego consiste en un acertijo para el usuario. Dependiendo de la opción que haya elegido previamente (escaleras o ascensor)se le mostrará el acertijo de manera invertida o no.
 
 Solución: **3**
 
@@ -98,12 +100,12 @@ Mediante el uso de la función `strcmp` se va comparando carácter a carácter l
 En caso de que ambas sean iguales, el usuario obtendrá una puntuación de **5 puntos**.
 Este método se ejecutará un total de cinco veces, una por cada palabra haciendo uso del `else if`.
 Por cada palabra no acertada se restará un punto.
+Tecleando (paso), re romperá dicho bucle y se mostrarán las soluciones. Solamente se almacenarán los puntos de las palabras que se hayan encontrado
 
 
 ### MINIJUEGO 4
 
-Se mostrará un mensaje secreto en pantalla con varios caracteres sobrantes. El usuario deberá ir eliminándolos hasta conseguir descifrarlo.
-Haciendo uso de la función `strcmp`, comentada en el minijuego anterior, se irán comparando los caracteres hasta obtener el código final.
+Se mostrará una cadena de texto (mensaje secreto) con varios caracteres sobrantes.l En dicha cadena de caractereshay 5 letras que se repiten de manera notable, el usuario deberá averiguarlos y así descifrar el código.
 
 
 ![image](https://user-images.githubusercontent.com/80399652/170772021-cd056e0a-f1d8-4c60-8e79-a4c51e04743d.png)
@@ -125,6 +127,22 @@ Uso del `switch case`
 
 ![image](https://user-images.githubusercontent.com/80399652/170775405-8d4aae9a-407f-4d93-96b5-8c0ca06ee307.png)
 
+
+
+En caso de haber perdido en el último minijuego, se hará un sumatorio total de la puntuación obtenida a lo largo de los juegos y se mostrará por pantalla.
+En caso contrario, se mostrará al ususario con un último acertijo, que en caso de adivinarlo se le abrirá  una caja fuerte con el merecido **erlenmeyer dorado** y habrá completado la yincana.
+
+En caso de no introducir el código final, se realizará un bucle hasta ser introducido.
+
+![image](https://user-images.githubusercontent.com/80399652/170780143-44cff4d7-e177-467d-905e-51b4d6e856a8.png)
+
+Código:**3857**
+
+![image](https://user-images.githubusercontent.com/80399652/170780472-5b1f0ceb-a708-4eb2-b088-c98c863be80f.png)
+
+
+
+¡¡ENHORABUENA!!
 
 
 
