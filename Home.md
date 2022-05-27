@@ -49,7 +49,7 @@ La función `(int main)` contiene una serie de características importantes:
 ![image](https://user-images.githubusercontent.com/80399652/170548083-ea964424-189c-47d1-b202-7f5eb04d30fe.png)
 
 
-Si elegimos la primera opción *reglas*. Se mostrarán las normas que se han de seguir para realizar el programa.
+Si elegimos la primera opción *reglas*. Se abrirá el fichero de entrada mostrando las normas que se han de seguir para realizar el programa.
 
 Si elegimos la opción *jugar* . Se irán mostrando los minijuegos de uno en uno, no pasando al siguiente hasta que el jugador lo haya completado o se haya rendido. El programa consta de cuatro minijuegos.
 
